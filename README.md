@@ -1,10 +1,9 @@
-# Secure Static Site with AWS CloudFront and Terraform
+Secure Static Site with AWS CloudFront and Terraform
 
 A fully automated **secure static website** deployment using **AWS S3** and **CloudFront**, provisioned with **Terraform**.
 
 ---
-
-## Features
+ Features
 
 - Static website hosted on **S3**  
 - **CloudFront** distribution with **Origin Access Control (OAC)** for secure access  
@@ -14,5 +13,5 @@ A fully automated **secure static website** deployment using **AWS S3** and **Cl
 
 ---
 
-## Architecture
+Architecture
 
